@@ -6,9 +6,14 @@ Daily general knowledge lessons with streaks, spaced review and an oral exam
 
 | Layer | Choice |
 | --- | --- |
-| Language | Python 3.14 |
-| Tests | pytest |
+| App | Plain HTML and JavaScript in `web/`, no build step, hosted as a claude.ai artifact |
+| Language | Python 3.14 (scripts and tests) |
+| Tests | pytest; `tests/test_web.py` runs the JavaScript suite in Node |
 | Lint | ruff |
+
+`docs/brief.md` holds the decisions, and the host capabilities the page needs. Append
+only to `web/content.js`: saved progress refers to unit ids and item positions. A merge
+does not update the hosted page; it is republished separately.
 
 ## Environment Variables
 

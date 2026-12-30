@@ -22,7 +22,9 @@ runs any shared action here (`--help` names them), with its failure kept under `
 ## Layout
 
 ```text
-wick/                  application code
+web/                   the app: a static page (index.html), its rules (logic.js) and units (content.js)
+docs/brief.md          what it is for, and why it works the way it does
+wick/                  Python package, empty so far
 tests/                tests
 scripts/                 project scripts (Python, each with tests)
 scripts/hooks/           vendored agent harness — edit upstream in devkit

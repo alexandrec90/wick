@@ -10,7 +10,7 @@ WEB = Path(__file__).resolve().parents[1] / "web"
 def test_logic_suite_passes():
     # Node is on the hosted runners and every workstation; a missing one is an error, not a skip.
     result = subprocess.run(
-        ["node", "--test", "logic.test.js"],
+        ["node", "--test", "logic.test.js"],  # noqa: S607 - Node's folder differs by machine
         cwd=WEB,
         capture_output=True,
         text=True,
